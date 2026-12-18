@@ -10,7 +10,7 @@ Turn your iPhone into a musical instrument. Bluetooth Low Energy (BLE) signal st
 
 | Five notes | One octave |
 | :---: | :---: |
-| <img src="docs/screenshots/five-notes.png" width="300" alt="Five notes — Handbell keyboard with F4 selected and live RSSI chart"> | <img src="docs/screenshots/octave.png" width="300" alt="One octave — Handbell keyboard with F4 selected and live RSSI chart"> |
+| <img src="docs/screenshots/five-notes.png" width="300" alt="Five notes — Handbell keyboard with F4 selected and live RSSI chart"> | <img src="docs/screenshots/octave.png" width="300" alt="One octave — Handbell keyboard with C4 selected and live RSSI chart"> |
 
 ## Signal path
 
