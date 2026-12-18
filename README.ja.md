@@ -8,6 +8,10 @@
 
 iPhone を楽器にするアプリです。BLE ビーコンの電波強度で音階を選び、軽く振ってベルを鳴らしたり、移動しながらテルミンの音を変えたりできます。Xcode からインストールして、まずは送信機なしで試せます。
 
+| 5音モード | 8音モード |
+| :---: | :---: |
+| <img src="docs/screenshots/five-notes.png" width="300" alt="5音モード — ハンドベルでファ（F4）を選択中の鍵盤とRSSIグラフ"> | <img src="docs/screenshots/octave.png" width="300" alt="8音モード — ハンドベルでファ（F4）を選択中の鍵盤とRSSIグラフ"> |
+
 ## 音が鳴るまで
 
 ```text
